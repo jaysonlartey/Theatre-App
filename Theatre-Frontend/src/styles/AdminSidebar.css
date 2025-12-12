@@ -1,0 +1,151 @@
+/* Sidebar container */
+.admin-sidebar {
+    width: 260px;
+    background-color: #0f2e63;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+  
+  /* Sidebar logo */
+  .sidebar-logo {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 1rem;
+  }
+  
+  /* Admin username text */
+  .admin-name {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Upload button */
+  .upload-btn {
+    background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+    color: #0f2e63;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .upload-btn:hover {
+    background-color: #e6e6e6;
+  }
+  
+  /* Navigation section */
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  
+  /* Standard nav button */
+  .nav-item {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .nav-item:hover {
+    background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+    color: #0f2e63;
+  }
+  
+  /* Highlight active page */
+  .nav-item.active {
+    background-color: #ffffff;
+    color: #0f2e63;
+    border-color: #0f2e63;
+  }
+  
+  /* Dropdown container */
+  .nav-item-dropdown {
+    width: 100%;
+    position: relative;
+  }
+  
+  /* The main dropdown button (Users) */
+  .user-dropdown {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .user-dropdown:hover {
+    background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+    color: #0f2e63;
+  }
+  
+  /* Highlight active Users button */
+  .user-dropdown.active {
+    background-color: #ffffff;
+    color: #0f2e63;
+    border-color: #0f2e63;
+  }
+  
+  /* Dropdown inner content */
+  .dropdown-content {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+    background-color: #1a3e8b;
+    border-radius: 10px;
+    position: relative;
+    width: 100%;
+  }
+  
+  /* Dropdown items (Add User button) */
+  .nav-subitem {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 0.95rem;
+    padding: 10px 10px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .nav-subitem:hover {
+    background-color: #0059b3;
+  }

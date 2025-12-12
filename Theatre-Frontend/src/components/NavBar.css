@@ -1,0 +1,178 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap");
+
+/* .navbar {
+  background-color: #003399;
+  padding: 20px 40px;
+  position: fixed;
+  top: 0;
+  left: 0; 
+  height: 80px;
+  width: 100vw; 
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+} */
+/* .navbar {
+  position: fixed;
+  top:      80px;     /* = the height of your header-container */
+/* left:     0;        
+  width:    100%; 
+  height:   80px;     /* whatever your navbar height is */
+/* z-index: 1000;      /* below the header */
+/* background-color: #003399;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;   */
+*/
+/* } */ */ */
+
+.nav-container {
+  /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto; */
+  background-color: #1f5aa4;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+    display: flex;
+  justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+}
+
+.logout-btn {
+  color: #003399;
+  background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;
+  ;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.logout-btn:hover {
+  background-color: #b71c1c;
+}
+
+.cart-icon {
+  padding-right: 10px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* .modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+  } */
+  
+  .close-button {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 20px;
+    background: none;
+    border: none;
+    color: #555;
+    cursor: pointer;
+  }
+  
+  .modal-action-btn {
+    padding: 10px 20px;
+    background-color: #004899;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .modal-action-btn:hover {
+    background-color: #003870;
+  }
+  
+  .navbar {
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #1f5aa4;
+    color: white;
+  }
+
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 20px;
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+}
+
+.modal-action-btn {
+  padding: 10px 20px;
+  background-color: #004899;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.modal-action-btn:hover {
+  background-color: #003870;
+}

@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    /* Target modern browsers */
+    "target": "ESNext",
+    /* Enable type definitions for DOM, ESNext libs */
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    /* React JSX transform */
+    "jsx": "react-jsx",
+    /* Modules and resolution */
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    /* Don’t output JS—Vite handles bundling */
+    "noEmit": true,
+    /* Strictness and safety */
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    /* Interop helpers */
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": false,
+    /* Base path for imports (optional) */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src/**/*.{ts,tsx}", "src/**/*.d.ts"],
+  "exclude": ["node_modules", "dist"]
+}

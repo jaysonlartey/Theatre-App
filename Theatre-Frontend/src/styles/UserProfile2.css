@@ -1,0 +1,13 @@
+.user-profile-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f5f7;
+}
+
+.user-profile-main {
+  flex-grow: 1;
+  padding: 3rem 2rem;
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: flex-start; /* align top vertically */
+}

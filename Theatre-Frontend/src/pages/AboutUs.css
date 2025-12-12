@@ -1,0 +1,108 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+/* 
+html, body {  
+    height: auto; 
+} */
+/* 
+body {
+    background-color: #E6EEF8; 
+} */
+
+/* .about-us-container {
+    text-align: center;
+    padding: 100px 20px;  
+    margin-top: 120px; 
+    font-family: 'Arial', sans-serif;
+    background-color: #E6EEF8;
+    min-height: 100vh; 
+}
+
+
+.season-title {
+    font-size: 28px;
+    color: #003399;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.show-section {
+    margin-bottom: 40px;
+}
+
+.show-title {
+    font-size: 20px;
+    color: #003399;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.show-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #003399;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: 0 auto;
+    color: white;
+}
+
+.show-container.reverse {
+    flex-direction: row-reverse;
+}
+
+.show-img {
+    width: 250px;
+    border-radius: 8px;
+}
+
+.show-details {
+    text-align: left;
+    max-width: 400px;
+}
+
+.buy-tickets-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+    color: #003399;
+    border: 2px solid #003399;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.buy-tickets-btn:hover {
+    background-color: #D0E2FF;
+}
+
+.season-links {
+    margin-top: 30px;
+    font-size: 16px;
+}
+
+.season-links a {
+    text-decoration: none;
+    color: #003399;
+    font-weight: bold;
+}
+
+/* .season-links a:hover {
+    text-decoration: underline;
+} */
+
+.footer {
+    margin-top: 20px;
+    background-color: #002c73;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+} 

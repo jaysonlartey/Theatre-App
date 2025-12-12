@@ -1,0 +1,27 @@
+.admin-panel-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: white;
+  color: black;
+}
+
+html.dark-mode .admin-panel-wrapper {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+.admin-panel-main {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f5f6f8;
+  color: black;
+}
+
+html.dark-mode .admin-panel-main {
+  background-color: #222222;
+  color: #f0f0f0;
+}
+  

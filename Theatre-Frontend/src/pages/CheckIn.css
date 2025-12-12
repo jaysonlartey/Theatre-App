@@ -1,0 +1,35 @@
+.checkin-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #004899;
+}
+
+#reader {
+    margin: 20px auto;
+}
+
+.ticket-info {
+    margin-top: 20px;
+    padding: 10px;
+    background: #004899;
+    color: white;
+    border-radius: 5px;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+}
+
+.success-message {
+    color: limegreen;
+    font-weight: bold;
+}

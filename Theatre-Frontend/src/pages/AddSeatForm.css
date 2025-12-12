@@ -1,0 +1,93 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+  
+  .modal-form {
+    background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .modal-form h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #1f5aa4;
+    text-align: center;
+  }
+  
+  .modal-form label {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .modal-form input,
+  .modal-form select {
+    margin-top: 0.25rem;
+    padding: 0.5rem;
+    border: 1px solid white;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+  }
+  
+  .modal-form input:focus,
+  .modal-form select:focus {
+    border-color: #1f5aa4;
+    outline: none;
+  }
+  
+  .modal-form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+  }
+  
+  .modal-form button {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+  }
+  
+  .modal-form button[type="submit"] {
+    background-color: #1f5aa4;
+    color: white;
+  }
+  
+  .modal-form button[type="submit"]:hover {
+    background-color: #174b8a;
+  }
+  
+  .modal-form button[type="button"] {
+    background-color: #e0e0e0;
+    color: #333;
+  }
+  
+  .modal-form button[type="button"]:hover {
+    background-color: #c8c8c8;
+  }
+  

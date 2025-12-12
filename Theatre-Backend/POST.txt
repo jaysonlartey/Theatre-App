@@ -1,0 +1,16 @@
+POST: 
+localhost:1339/seatMap
+{
+    "seatNum": 10,
+    "price": 9.99,
+    "availability": false
+}
+GET:
+localhost:1339/seatMap/10
+PUT:
+localhost:1339/seatMap/10
+{
+"availability": true
+}
+DELETE:
+localhost:1339/seatMap/10

@@ -1,0 +1,105 @@
+/* Overall footer container */
+.custom-footer {
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+  padding: 40px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Row 1 - Social Media Icons */
+.footer-socials {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.footer-socials img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.footer-socials img:hover {
+  transform: scale(1.2);
+}
+
+/* Row 2 - Contact Info (in one horizontal line) */
+.footer-contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1300px;
+  flex-wrap: nowrap;
+  text-align: left;
+  gap: 10px;
+}
+
+.footer-contact-row div {
+  flex: 1 1 16.6%; /* 6 equal sections */
+  min-width: 180px;
+  box-sizing: border-box;
+}
+
+.footer-contact-row h4 {
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Row 3 - Bottom Bar */
+.footer-bottom {
+  border-top: 1px solid gray;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1300px;
+  font-size: 14px;
+}
+
+.footer-bottom-left img {
+  width: 130px;
+}
+
+.footer-bottom-center,
+.footer-bottom-right {
+  white-space: nowrap;
+}
+
+/* Optional: make sure this doesn't stack on narrow viewports */
+@media (max-width: 768px) {
+  .footer-contact-row {
+    flex-wrap: wrap;
+  }
+
+  .footer-contact-row div {
+    flex: 1 1 45%;
+    margin-bottom: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-bottom-left,
+  .footer-bottom-center,
+  .footer-bottom-right {
+    width: 100%;
+  }
+}
+.footer-wrapper {
+  width: 100vw;
+  background-color: black;
+}

@@ -1,0 +1,165 @@
+.update-form {
+  background-color: white;
+  color: black;
+  font-family: sans-serif;
+  padding: 1rem;
+  max-width: 900px;
+  margin: auto;
+}
+input,
+textarea {
+  color: black;
+  background-color: #f4f4f4;
+  border-color: #555;
+}
+.update-form h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.form-subtext {
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.form-columns {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+input,
+textarea {
+  padding: 0.5rem;
+  border: 1px solid #555;
+  border-radius: 2px;
+  background-color: #f4f4f4;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+label {
+  font-weight: bold;
+  text-align: left;
+  display: block; /* ensures it spans the full width of its column */
+  margin-bottom: 0.2rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+small {
+  font-size: 0.7rem;
+  color: #666;
+}
+
+.submit-container {
+  text-align: right;
+  margin-top: 1.5rem;
+}
+
+button[type="submit"] {
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  border: 1px solid #aaa;
+  /* background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;; */
+  cursor: pointer;
+}
+
+.inline-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.inline-field label {
+  margin: 0;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.add-show-button,
+.get-show-button {
+  background-color: #2557a7;
+  color: white;
+  font-size: 1.75rem;
+  font-weight: 500;
+  padding: 1rem 0;
+  width: 90%;
+  max-width: 600px;
+  margin: 3rem auto;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  display: block;
+  border-radius: 4px;
+}
+
+.success-popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  animation: fadeInOut 5s ease-in-out;
+}
+
+.fail-popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #e53935;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  animation: fadeInOut 5s ease-in-out;
+}
+html.dark-mode .update-form {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+html.dark-mode input,
+html.dark-mode textarea {
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  border-color: #777;
+}
+
+html.dark-mode .form-subtext,
+html.dark-mode small {
+  color: #aaa;
+}
+
+html.dark-mode button[type="submit"] {
+  background-color: #333;
+  color: #f0f0f0;
+  border-color: #888;
+}

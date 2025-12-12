@@ -1,0 +1,41 @@
+.user-profile-card {
+  background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  text-align: center;
+  color: black;
+}
+.user-details-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 20px; 
+}
+.user-profile-card h2 {
+  margin-bottom: 1rem;
+  color: #0f2e63;
+}
+
+.user-profile-card p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: black;
+}
+
+.user-profile-card strong {
+  font-weight: bold;
+}
+
+.user-avatar{
+  height: 150px;
+}
+.user-info{
+  text-align: center;
+}

@@ -1,0 +1,58 @@
+.admin-info-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 40px; 
+}
+.admin-info-card {
+    background-color: white;
+}
+
+html.dark-mode & {
+  background-color: #1e1e1e;;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .left-info img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+  }
+  
+  .right-info {
+    text-align: left;
+  }
+  
+  .right-info p {
+    margin: 12px 0;
+    font-size: 1rem;
+    color: #333;
+  }
+  html.dark-mode .right-info p {
+    color: #f0f0f0; /* light text for dark mode */
+}
+  .section-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+    html.dark-mode .section-title {
+    color: #f0f0f0; /* light text for dark mode */
+}
+  .show-toggle {
+    margin-left: 10px;
+    padding: 4px 10px;
+    font-size: 13px;
+    background-color: #1838a1;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }

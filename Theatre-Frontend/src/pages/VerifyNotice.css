@@ -1,0 +1,28 @@
+.verify-notice-container {
+    text-align: center;
+    padding: 50px;
+}
+
+.verify-notice-container h2 {
+    color: #004a99;
+}
+
+.verify-notice-container p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.go-to-login-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 18px;
+    background-color: #004a99;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.go-to-login-btn:hover {
+    background-color: #004a99;
+}

@@ -1,0 +1,167 @@
+.cart-container {
+  max-width: 800px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h2 {
+  color: #004899;
+  margin-bottom: 20px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table th, .cart-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table th {
+  background-color: #004899;
+  color: black;
+}
+
+.cart-table td input {
+  width: 80px;
+  padding: 5px;
+  text-align: center;
+}
+
+.cart-table button {
+  background: white;
+  border: 2px solid #004899;
+  color: #004899;
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart-table button:hover {
+  background: #D0E2FF;
+}
+
+.summary {
+  text-align: right;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.summary p {
+  margin: 5px 0;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.pay-button {
+  width: 100%;
+  background-color: #004899;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.pay-button:hover {
+  background-color: #003377;
+}
+
+.back-button {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  background: transparent;
+  border: none;
+  color: #004899;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.back-button:hover {
+  color: #003377;
+}
+/* Dark mode styles */
+html.dark-mode .cart-container {
+  background: #1e1e1e;
+  color: #f0f0f0;
+}
+
+html.dark-mode .cart-table th {
+  background-color: #333;
+  color: #f0f0f0;
+}
+
+html.dark-mode .cart-table td {
+  border-color: #555;
+  color: #f0f0f0;
+}
+
+html.dark-mode .cart-table button {
+  background: #2a2a2a;
+  border-color: #888;
+  color: #f0f0f0;
+}
+
+html.dark-mode .cart-table button:hover {
+  background: #444;
+}
+
+html.dark-mode .summary p,
+html.dark-mode .total,
+html.dark-mode .back-button,
+html.dark-mode .pay-button {
+  color: #f0f0f0;
+}
+
+html.dark-mode .back-button:hover {
+  color: #ccc;
+}
+/* ✅ Light mode fallback */
+html.light-mode .cart-container {
+  background: white;
+  color: black;
+}
+
+html.light-mode .cart-table th {
+  background-color: #f5f5f5;
+  color: black;
+}
+
+html.light-mode .cart-table td {
+  border-color: #ccc;
+  color: black;
+}
+
+html.light-mode .cart-table button {
+  background: #f0f0f0;
+  color: black;
+  border: 1px solid #ccc;
+}
+
+html.light-mode .cart-table input[type="text"] {
+  background: white;
+  color: black;
+  border: 1px solid #ccc;
+}
+
+html.light-mode .summary p,
+html.light-mode .total,
+html.light-mode .back-button{
+  color: black;
+}

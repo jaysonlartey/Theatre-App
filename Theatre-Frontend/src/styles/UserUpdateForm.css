@@ -1,0 +1,73 @@
+/* Ensure parent layout allows full width */
+.user-profile-main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+  }
+  .user-profile-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+  /* This is the form card */
+  .update-form-container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px; /* Wider now */
+    display: flex;
+    justify-content: center; /* center horizontally */
+    flex-direction: column;
+    gap: 16px;
+    color: black;
+  }
+  
+  .update-form-container label {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  
+  .update-form-container input {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+  }
+  
+  .password-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .show-password-btn {
+    padding: 6px 10px;
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+  }
+  
+  .update-form-container button[type="submit"] {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #1a1a1a;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .update-form-container button[type="submit"]:hover {
+    background-color: #333;
+  }
+  

@@ -1,0 +1,11 @@
+keep seats in cart when user clicks away(save selected seats)
+display the show on the left or the cart
+
+have something to indicate you need to double click
+admin: update price and availability not seat num
+user: when you remove seats, seats shouldn’t come back after returning from checkout
+when you add seat: shouldn’t have to reload the page
+have a bulk add seat
+make sure seatmap saves
+give admin prompt to save before leaving
+****NEED TO ADD PRICE TO QR CODE VERIFY TICKET METHOD

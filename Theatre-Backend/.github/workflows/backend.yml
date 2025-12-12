@@ -1,0 +1,30 @@
+name: Deploy Backend
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deployment:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: 18
+
+    - name: Install Dependencies
+      run: npm ci 
+
+    - name: TypeScript Compile Check
+      run: npx tsc --noEmit
+
+    - name: Deploy to Render
+      run: |
+        curl -X POST https://api.render.com/deploy/srv-JacTheatreBackend \
+        -H "Authorization: Bearer ${{ secrets.RENDER_API_KEY }}"
