@@ -19,6 +19,19 @@ This project demonstrates both **frontend** and **backend** development skills, 
 - **Seat Map Management**: Admins can create and manage seat maps for different theatres and showings.
 - **User Management**: Admins can view, edit, and delete user accounts as necessary.
 
+  
+## Screenshots
+
+### Seat Selection Interface
+![Seat selection screen](assets/user-seat-map.png)
+
+### Cart
+![Show listings](assets/cart.png)
+
+### Admin Seat Map Screen
+![Admin dashboard](assets/admin-seat-map.png)
+
+
 ## Technologies Used
 
 - **Frontend**: 
